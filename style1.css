@@ -1,0 +1,56 @@
+.body{
+    
+    margin: auto;
+}
+.block{
+    width: 500px;
+   
+    margin: auto;
+    border: 2px solid black;
+}
+.header h1{
+    text-align: center;
+    color: green;
+}
+.header u{
+    font-weight: bolder;
+    color: blue;
+    font-size: 20px;
+}
+.content{
+    text-align: center;
+    
+}
+.content h2{
+    background-color: pink ;
+    color:rgb(230, 24, 209);
+}
+.tho{
+    background-color:rgb(247, 247, 178);
+    padding: 1px;
+    margin: auto;
+}
+.tho p{
+    margin: 2px;
+}
+.blue{
+    color: blue;
+}
+.pink{
+    color: rgb(172, 47, 116);
+}
+.green{
+    color: green;
+}
+.line{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.tho a{
+    
+    background-color: aqua;
+    height: 1px;
+    width: 100px;
+}
